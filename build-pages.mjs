@@ -4,6 +4,7 @@
 import { writeFileSync, mkdirSync } from "node:fs";
 import { dirname, join } from "node:path";
 import { fileURLToPath } from "node:url";
+import { sitemapXml } from "./scripts/lastmod.mjs";
 
 const DIR = dirname(fileURLToPath(import.meta.url));
 const ORIGIN = "https://www.kwoter.ai";
@@ -177,7 +178,6 @@ for(const p of live){
 mkdirSync(join(DIR,"solutions"),{recursive:true});
 writeFileSync(join(DIR,"solutions","index.html"),hub());
 urls.push(`${ORIGIN}/solutions/`);
-const sm=`<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n`+urls.map(u=>`  <url><loc>${u}</loc></url>`).join("\n")+`\n</urlset>\n`;
-writeFileSync(join(DIR,"sitemap.xml"),sm);
+writeFileSync(join(DIR,"sitemap.xml"), sitemapXml(urls, DIR));
 writeFileSync(join(DIR,"pages-urls.txt"),urls.join("\n")+"\n");
 console.log(`Built ${live.length} live pages + hub + sitemap (${urls.length} urls). HELD (not published): ${[...HOLD].join(", ")}`);

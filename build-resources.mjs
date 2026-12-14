@@ -4,6 +4,7 @@
 import { writeFileSync, mkdirSync, readFileSync, existsSync } from "node:fs";
 import { dirname, join } from "node:path";
 import { fileURLToPath } from "node:url";
+import { sitemapXml } from "./scripts/lastmod.mjs";
 
 const DIR = dirname(fileURLToPath(import.meta.url));
 const ORIGIN = "https://www.kwoter.ai";
@@ -128,6 +129,5 @@ resUrls.unshift(`${ORIGIN}/resources/`);
 let pageUrls=[];
 if(existsSync(join(DIR,"pages-urls.txt"))) pageUrls=readFileSync(join(DIR,"pages-urls.txt"),"utf8").split("\n").filter(Boolean);
 const all=[...new Set([...pageUrls, ...resUrls])];
-const sm=`<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n`+all.map(u=>`  <url><loc>${u}</loc></url>`).join("\n")+`\n</urlset>\n`;
-writeFileSync(join(DIR,"sitemap.xml"),sm);
+writeFileSync(join(DIR,"sitemap.xml"), sitemapXml(all, DIR));
 console.log(`Published ${articles.length} articles + resources hub. Combined sitemap: ${all.length} urls.`);
