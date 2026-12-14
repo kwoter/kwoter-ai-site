@@ -1,0 +1,32 @@
+# Kwoter AI
+
+> Kwoter AI is the AI operating system for UK insurance brokers, built by Kwoter (Kwoter Limited, authorised and regulated by the Financial Conduct Authority, Firm Reference Number 1039951). It covers reception, outbound calling, renewals, claims, compliance and finance, and plugs into the systems a brokerage already runs, including Acturis, SSP and Open GI. Pricing is to be announced.
+
+Kwoter AI is a subscription product: specialist AI agents for brokerage work. Anything that needs a person is handed to a person. Tiers are Starter, Growth, Pro and Enterprise. Launch pricing is to be announced.
+
+## Solutions
+
+- [Solutions hub](https://www.kwoter.ai/solutions/): Specialist AI agents for insurance brokerages and MGAs.
+- [AI for insurance brokers](https://www.kwoter.ai/ai-for-insurance-brokers/): An AI workforce for brokerages, covering calls, renewals, claims, compliance and finance.
+- [AI for MGAs](https://www.kwoter.ai/ai-for-mgas/): An AI workforce for high-volume calls, renewals, claims and admin.
+- [AI receptionist](https://www.kwoter.ai/ai-receptionist/): Answers inbound calls around the clock, handles routine enquiries and routes the rest.
+- [AI outbound caller](https://www.kwoter.ai/ai-outbound-caller/): Follows up leads and quotes so opportunities are chased.
+- [AI renewals](https://www.kwoter.ai/ai-renewals/): Chases and progresses renewals before they lapse.
+
+## Resources
+
+- [Resources hub](https://www.kwoter.ai/resources/): Insights on AI in insurance broking.
+- [How AI is changing insurance broking](https://www.kwoter.ai/resources/how-ai-is-changing-insurance-broking/): How brokerages use AI for calls, renewals and admin.
+- [Brokerage tasks you can automate with AI](https://www.kwoter.ai/resources/brokerage-tasks-you-can-automate-with-ai/): High-volume tasks brokers are automating.
+- [Speed to lead in insurance](https://www.kwoter.ai/resources/speed-to-lead-insurance/): Why fast follow-up wins insurance business.
+
+## Other
+
+- [Home](https://www.kwoter.ai/): Kwoter AI product overview.
+- [Videos](https://www.kwoter.ai/videos/): Short films on the AI workforce and the quoting platform underneath.
+- [Kwoter quoting platform](https://www.kwoter.co.uk/): The Kwoter quoting platform.
+
+## Contact
+
+- Email: u2us@kwoter.co.uk
+- Demo: https://www.kwoter.co.uk/#book-a-demo

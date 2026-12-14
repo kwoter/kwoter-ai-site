@@ -1,4 +1,17 @@
-User-Agent: *
+# Public pages stay allowed. The crawlers below are named so search and AI bots are explicitly welcome.
+
+User-agent: *
+Allow: /
+
+User-agent: Bingbot
+User-agent: OAI-SearchBot
+User-agent: GPTBot
+User-agent: ChatGPT-User
+User-agent: PerplexityBot
+User-agent: ClaudeBot
+User-agent: Claude-SearchBot
+User-agent: Google-Extended
+User-agent: Applebot-Extended
 Allow: /
 
 Sitemap: https://www.kwoter.ai/sitemap.xml
